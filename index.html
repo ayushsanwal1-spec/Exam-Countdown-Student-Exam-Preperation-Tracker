@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exam Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>📚 Exam Dashboard</h1>
+
+<div class="card">
+<h2>Exam Details</h2>
+<input id="ename" placeholder="Exam Name">
+<input type="date" id="edate">
+<button onclick="saveExam()">Save</button>
+<p id="exam"></p>
+<p id="cd"></p>
+</div>
+
+<div class="card">
+<h2>Subject Planner</h2>
+<input id="sub" placeholder="Subject">
+<input id="top" placeholder="Topic">
+<button onclick="addTask()">Add</button>
+<div id="list"></div>
+</div>
+
+<div class="card">
+<h2>Daily Checklist</h2>
+<input id="dailyInput" placeholder="Daily Task">
+<button onclick="addDaily()">Add</button>
+<div id="dlist"></div>
+</div>
+
+<div class="card">
+<h2>Progress</h2>
+<div class="bar"><div id="p" class="fill">0%</div></div>
+</div>
+
+</div>
+
+<!-- 🔥 IMPORTANT ORDER -->
+<script type="module" src="firebase.js"></script>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
